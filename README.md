@@ -1,2 +1,3 @@
 # iPad-Web-app
-*Sample Repo*
+*A simple webapp-example for adding to iPads and iPhones.
+You can set a custom name and icon.*
